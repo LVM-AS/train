@@ -248,7 +248,7 @@ echo "|||||||||||||||||||||||||||||||||||||||||||||||||||||"
 
 # echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
 # echo "removing old custom node repositories"
-# cd /workspace/ComfyUI/custom_nodes
+cd /workspace/ComfyUI/custom_nodes
 # rm -rf ComfyUI-Manager/
 # rm -rf Civicomfy/
 # rm -rf ComfyUI-KJNodes/

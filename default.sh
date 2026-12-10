@@ -248,7 +248,7 @@ echo "|||||||||||||||||||||||||||||||||||||||||||||||||||||"
 
 # echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
 # echo "removing old custom node repositories"
-cd /workspace/ComfyUI/custom_nodes
+# cd /workspace/ComfyUI/custom_nodes
 # rm -rf ComfyUI-Manager/
 # rm -rf Civicomfy/
 # rm -rf ComfyUI-KJNodes/
@@ -257,6 +257,7 @@ cd /workspace/ComfyUI/custom_nodes
 
 echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
 echo "cloning essential custom nodes repositories"
+cd /workspace/ComfyUI/custom_nodes
 git clone https://github.com/Comfy-Org/ComfyUI-Manager
 git clone https://github.com/kijai/ComfyUI-KJNodes
 git clone https://github.com/city96/ComfyUI-GGUF
@@ -269,6 +270,7 @@ echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
 
 echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
 echo "cloning general packs and misc custom nodes repositories"
+cd /workspace/ComfyUI/custom_nodes
 git clone https://github.com/ltdrdata/ComfyUI-Impact-Pack
 git clone https://github.com/ltdrdata/ComfyUI-Inspire-Pack
 git clone https://github.com/djbielejeski/a-person-mask-generator
@@ -289,6 +291,7 @@ echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
 
 echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
 echo "cloning functions and features custom nodes repositories"
+cd /workspace/ComfyUI/custom_nodes
 git clone https://github.com/Fannovel16/ComfyUI-Frame-Interpolation
 git clone https://github.com/kijai/ComfyUI-WanVideoWrapper
 git clone https://github.com/yuvraj108c/ComfyUI-Video-Depth-Anything

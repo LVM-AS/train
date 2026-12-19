@@ -490,22 +490,22 @@ pip3 cache purge
 echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
 
 
-# echo "|||||||||||||||||||||||||||||||||||||||||||||||||||||"
-# echo "|||||||||||||||||||||||||||||||||||||||||||||||||||||"
-# echo "||||||||||||||||| STARTING DOWNLOADS ||||||||||||||||"
-# echo "||||||||||||||||| STARTING DOWNLOADS ||||||||||||||||"
-# echo "||||||||||||||||| STARTING DOWNLOADS ||||||||||||||||"
-# echo "|||||||||||||||||||||||||||||||||||||||||||||||||||||"
-# echo "|||||||||||||||||||||||||||||||||||||||||||||||||||||"
+echo "|||||||||||||||||||||||||||||||||||||||||||||||||||||"
+echo "|||||||||||||||||||||||||||||||||||||||||||||||||||||"
+echo "||||||||||||||||| STARTING DOWNLOADS ||||||||||||||||"
+echo "||||||||||||||||| STARTING DOWNLOADS ||||||||||||||||"
+echo "||||||||||||||||| STARTING DOWNLOADS ||||||||||||||||"
+echo "|||||||||||||||||||||||||||||||||||||||||||||||||||||"
+echo "|||||||||||||||||||||||||||||||||||||||||||||||||||||"
 
 
-# echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
-# echo "removing files and folders to be replaced by huggingface repo"
-# rm -rf /workspace/ComfyUI/user/default/comfy.settings.json
-# rm -rf /workspace/ComfyUI/comfy_extras/nodes_qwen.py
-# rm -rf /workspace/ComfyUI/custom_nodes/ComfyUI-QwenVL/hf_models.json
-# cd /workspace
-# echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
+echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
+echo "removing files and folders to be replaced by huggingface repo"
+rm -rf /workspace/ComfyUI/user/default/comfy.settings.json
+rm -rf /workspace/ComfyUI/comfy_extras/nodes_qwen.py
+rm -rf /workspace/ComfyUI/custom_nodes/ComfyUI-QwenVL/hf_models.json
+cd /workspace
+echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
 
 
 echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
@@ -520,12 +520,12 @@ hf auth login --token "$HF_TOKEN"
 echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
 
 
-# echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
-# echo "- - - - - - |||| 49108215MI 0.013 GB |||| - - - - - -"
-# cd /workspace/ComfyUI
-# hf download LVMCS/49108215MI --local-dir .
-# rm -rf .cache/
-# echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
+echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
+echo "- - - - - - |||| 49108215MI 0.013 GB |||| - - - - - -"
+cd /workspace/ComfyUI
+hf download LVMCS/49108215MI --local-dir .
+rm -rf .cache/
+echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
 
 
 # echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"

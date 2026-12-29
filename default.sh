@@ -442,7 +442,7 @@ echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
 echo "uninstalling numpy to restore correct version with ComfyUI requirements"
 pip uninstall -y numpy
 pip3 uninstall -y numpy
-echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
+echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -" 
 
 
 echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"

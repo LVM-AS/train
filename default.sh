@@ -451,10 +451,6 @@ pip install -r /workspace/ComfyUI/requirements.txt #numpy==1.26.4 torch torchvis
 pip install -r /workspace/ComfyUI/manager_requirements.txt #numpy==1.26.4 torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu128
 echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
 
-echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
-echo "repairing was-node-suite-comfyui numpy requirements"
-pip install -r /workspace/ComfyUI/custom_nodes/was-node-suite-comfyui/requirements.txt
-echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
 
 # echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
 # echo "reinstalling numpy to ensure compatibility"
@@ -484,6 +480,12 @@ cd /workspace/ComfyUI/custom_nodes/rgthree-comfy
 git switch -c main --track origin/main
 git switch main
 git reset --hard origin/main
+echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
+
+
+echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
+echo "repairing was-node-suite-comfyui numpy requirements"
+pip install -r /workspace/ComfyUI/custom_nodes/was-node-suite-comfyui/requirements.txt
 echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
 
 

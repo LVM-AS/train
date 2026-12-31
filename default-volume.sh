@@ -484,6 +484,12 @@ echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
 
 
 echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
+echo "repairing was-node-suite-comfyui numpy requirements"
+pip install -r /workspace/ComfyUI/custom_nodes/was-node-suite-comfyui/requirements.txt
+echo "- - - - - - - - - - --  DONE -- - - - - - - - - - - -"
+
+
+echo "- - - - - - - - - - - ||||||||| - - - - - - - - - - -"
 echo "cleaning up pip cache to save space"
 pip cache purge
 pip3 cache purge
